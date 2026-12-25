@@ -10,7 +10,7 @@ public class InjectedFieldController {
     @Autowired
     public GreetingService greetingService;
 
-    public String sayGreeting() {
-        return greetingService.sayGreeting();
+    public String sayHello() {
+        return greetingService.sayHello();
     }
 }

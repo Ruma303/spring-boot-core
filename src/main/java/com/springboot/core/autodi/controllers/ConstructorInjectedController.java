@@ -12,7 +12,7 @@ public class ConstructorInjectedController {
         this.greetingService = greetingService;
     }
 
-    public String sayGreeting() {
-        return greetingService.sayGreeting();
+    public String sayHello() {
+        return greetingService.sayHello();
     }
 }
